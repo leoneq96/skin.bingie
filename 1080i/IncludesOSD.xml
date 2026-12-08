@@ -2255,7 +2255,6 @@
 					<orientation>horizontal</orientation>
 					<onclick>SetProperty(DisableOSDCast,1,home)</onclick>
 					<onclick>Action(Close)</onclick>
-					<onclick>RunScript(plugin.video.tmdb.bingie.helper,recommendations=oninfo,tmdb_type=person,tmdb_id=$INFO[Container($PARAM[id]).ListItem.UniqueID(tmdb)],window_id=1191)</onclick>
 					<itemlayout height="347" width="238">
 			        <control type="group">
 						<width>240</width>

@@ -8,23 +8,23 @@
     </variable>
 	
 	<variable name="SearchTMDBAll">
-        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.tmdb.bingie.helper?info=search&amp;tmdb_type=both&amp;nextpage=false&amp;query=</value>
+        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.fanfilm/multi/search/new?query=$INFO[Skin.String(CustomSearchTerm)]</value>
     </variable>
 	
 	<variable name="SearchTMDBMovies">
-        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.tmdb.bingie.helper?info=search&amp;tmdb_type=movie&amp;nextpage=false&amp;query=</value>
+        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.fanfilm/movie/search/new?query=$INFO[Skin.String(CustomSearchTerm)]</value>
     </variable>
 	
 	<variable name="SearchTMDBCollections">
-        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.tmdb.bingie.helper?info=search&amp;tmdb_type=collection&amp;nextpage=false&amp;query=</value>       
+        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.fanfilm/collection/search/new?query=$INFO[Skin.String(CustomSearchTerm)]</value>       
     </variable>
 	
 	<variable name="SearchTMDBShows">
-        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.tmdb.bingie.helper?info=search&amp;tmdb_type=tv&amp;nextpage=false&amp;query=</value>       
+        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.fanfilm/show/search/new?query=$INFO[Skin.String(CustomSearchTerm)]</value>       
     </variable>
 	
 	<variable name="SearchTMDBPeople">
-        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.tmdb.bingie.helper?info=search&amp;tmdb_type=person&amp;nextpage=false&amp;query=</value>       
+        <value condition="!String.IsEmpty(Control.GetLabel(987)) + !String.IsEmpty(Skin.String(CustomSearchTerm))">plugin://plugin.video.fanfilm/person/search/new?query=$INFO[Skin.String(CustomSearchTerm)]</value>       
     </variable>
 
     <variable name="EmptySearchResultsString">
@@ -231,97 +231,97 @@
         <content>
 			<item>
                 <label>$LOCALIZE[31432]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_day&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31453]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_day&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31454]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_week&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31540]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trending_week&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31347]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=popular&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31346]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=popular&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31339]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=top_rated&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/top_rated</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31340]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=top_rated&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/top_rated</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31343]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=revenue_movies&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/discover?sort_by=revenue.desc</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31335]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=most_voted&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/discover?sort_by=vote_count.desc</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31336]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=most_voted&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/discover?sort_by=vote_count.desc</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
             <item>
                 <label>$LOCALIZE[31337]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_trending&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31328]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_trending&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/trending</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
             <item>
                 <label>$LOCALIZE[31326]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_popular&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31319]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_popular&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31313]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostplayed&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31314]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostplayed&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31315]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=movie&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/movie/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>
 			<item>
                 <label>$LOCALIZE[31316]</label>
-                <property name="path">plugin://plugin.video.tmdb.bingie.helper?info=trakt_mostviewers&amp;tmdb_type=tv&amp;nextpage=false&amp;length=1</property>
+                <property name="path">plugin://plugin.video.fanfilm/show/popular</property>
                 <visible>String.IsEmpty(Skin.String(CustomSearchTerm))</visible>
             </item>			
         </content>

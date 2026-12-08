@@ -1929,7 +1929,7 @@
         </control>
 		<include content="SkinSettings_AddonButton">
             <param name="id" value="300" />
-            <param name="addon" value="script.bingie.widgets" />
+            <param name="addon" value="plugin.video.fanfilm" />
         </include>
         <include content="SkinSettings_AddonButton">
             <param name="id" value="301" />
@@ -1949,7 +1949,7 @@
         </include>
 		<include content="SkinSettings_AddonButton">
             <param name="id" value="305" />
-            <param name="addon" value="plugin.video.tmdb.bingie.helper" />
+            <param name="addon" value="script.fanfilm.media" />
         </include>
         <include content="SkinSettings_AddonButton">
             <param name="id" value="306" />
