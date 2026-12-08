@@ -1,0 +1,23 @@
+# Kodi userdata
+userdata/
+*.log
+
+# Secrets
+*.token
+*.secret
+*password*
+*api_key*
+*.env
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+~/Library/Application Support/Kodi/
+
+# Build artifacts
+*.zip
+*.xbt
