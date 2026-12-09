@@ -1307,7 +1307,7 @@ msgid "Bingie Episodes"
 msgstr ""
 
 msgctxt "#31319"
-msgid "Trakt Popular TV Shows"
+msgid "Popular TV Shows"
 msgstr ""
 
 msgctxt "#31320"
@@ -1335,7 +1335,7 @@ msgid "Show current weather"
 msgstr ""
 
 msgctxt "#31326"
-msgid "Trakt Popular Movies"
+msgid "Popular Movies"
 msgstr ""
 
 msgctxt "#31327"
@@ -1343,7 +1343,7 @@ msgid "Clearlogo/title position (except Bingie views)"
 msgstr ""
 
 msgctxt "#31328"
-msgid "Trakt Trending TV Shows"
+msgid "Trending TV Shows"
 msgstr ""
 
 msgctxt "#31329"
@@ -1379,7 +1379,7 @@ msgid "Most Voted TV Shows"
 msgstr ""
 
 msgctxt "#31337"
-msgid "Trakt Trending Movies"
+msgid "Trending Movies"
 msgstr ""
 
 msgctxt "#31338"

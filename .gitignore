@@ -21,3 +21,11 @@ __pycache__/
 # Build artifacts
 *.zip
 *.xbt
+
+# Generated at runtime by script.skinshortcuts (do not commit)
+1080i/script-skinshortcuts-includes.xml
+
+# One-off maintenance scripts
+replace_paths*.py
+remove_bingie_calls.py
+fix_ampersands.py
