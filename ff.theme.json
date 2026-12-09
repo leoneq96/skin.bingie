@@ -1,0 +1,8 @@
+{
+    "name": "Bingie",
+    "description": {
+        "en": "Bingie look for FanFilm: near-black rounded panels, white text, light-grey focus and Bingie red accents.",
+        "pl": "Wygląd Bingie dla FanFilm: czarne zaokrąglone panele, biały tekst, jasnoszary fokus i czerwone akcenty Bingie."
+    },
+    "image": "resources/icon.png"
+}
